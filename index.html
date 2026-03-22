@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1a1a2e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>House Tracker</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🏠 House Tracker</h1>
+      <button id="theme-toggle" title="Toggle theme">🌙</button>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-cat="repairs">🔧 Repairs</button>
+      <button class="tab" data-cat="documents">📄 Documents</button>
+      <button class="tab" data-cat="appointments">📅 Appointments</button>
+      <button class="tab" data-cat="listing">🏷️ Listing</button>
+      <button class="tab" data-cat="general">📝 General</button>
+    </nav>
+
+    <main>
+      <div class="add-task">
+        <input type="text" id="task-input" placeholder="Add a task..." />
+        <select id="priority-select">
+          <option value="normal">Normal</option>
+          <option value="high">High</option>
+          <option value="low">Low</option>
+        </select>
+        <button id="add-btn">Add</button>
+      </div>
+
+      <div class="task-stats">
+        <span id="stats-text"></span>
+      </div>
+
+      <ul id="task-list"></ul>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
