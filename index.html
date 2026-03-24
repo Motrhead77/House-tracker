@@ -11,6 +11,8 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <canvas id="fireworks-canvas"></canvas>
+
   <div class="app">
     <header>
       <h1>🏠 House Tracker</h1>
@@ -33,10 +35,12 @@
           <option value="high">High</option>
           <option value="low">Low</option>
         </select>
+        <input type="date" id="due-date" title="Target date" />
         <button id="add-btn">Add</button>
       </div>
 
       <div class="task-stats">
+        <div class="progress-bar"><div id="progress-bar-fill"></div></div>
         <span id="stats-text"></span>
       </div>
 
